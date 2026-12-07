@@ -4,17 +4,6 @@
   "description": "Święta to czas małych życzeń i dużych uśmiechów. Oto zestawienie pomysłów na prezenty, które uczynią te Boże Narodzenie jeszcze bardziej wyjątkowymi.",
   "gifts": [
     {
-      "id": 1,
-      "name": "Bujak drewniany + zjeżdżalnia / ścianka wspinaczkowa M – Babywood",
-      "image": "https://babywood.pl/environment/cache/images/productGfx_2784_1600_1600/bujak---zjezdzalnia-M-szary.webp",
-      "url": "https://babywood.pl/pl/p/Bujak-drewniany-zjezdzalnia-scianka-wspinaczkowa-M/121",
-      "price": 582,
-      "category": "Zabawki i gry",
-      "shortDescription": "Wielofunkcyjny drewniany bujak Montessori ze zjeżdżalnią i ścianką wspinaczkową. Z poduszką do bujaka +180 zł",
-      "description": "Wielofunkcyjny bujak Montessori z deską, która z jednej strony służy jako zjeżdżalnia, a z drugiej ma uchwyty lub kamienie do wspinaczki. Wspiera równowagę, koordynację i sprawność ruchową dziecka.",
-      "variant": "Rozmiar M"
-    },
-    {
       "id": 2,
       "name": "Little Dutch – drewniana zjeżdżalnia z 4 autkami",
       "image": "https://a.allegroimg.com/s128/11ac46/02e13c6f4db28d48e72434877bbf/Zjezdzalnia-Little-Dutch-Fairy-Garden-FSC-LD7355-Kod-producenta-8713291773554",
@@ -46,17 +35,6 @@
       "shortDescription": "Książeczka na dobranoc z serii Akademia Mądrego Dziecka. Może być inna, nie mamy żadnej :)",
       "description": "Książeczka z serii Wieczorynka Akademii Mądrego Dziecka, przygotowana do wspólnego czytania przed snem. Pomaga stworzyć spokojny wieczorny rytuał i wyciszyć się po dniu.",
       "variant": "Seria ze światełkami"
-    },
-    {
-      "id": 5,
-      "name": "A kuku! Kocham cię!",
-      "image": "https://ecsmedia.pl/cir/n/a-kuku-kocham-cie-6351707241042496312/dbca6c4b96464236a24834b491deb764.webp",
-      "url": "https://www.empik.com/a-kuku-kocham-cie-ingela-p-arrhenius,p1595002008,ksiazka-p",
-      "price": 26,
-      "category": "Książki",
-      "shortDescription": "Tekturowa książeczka z okienkami. Mamy Akuku krówko! i jest super :)",
-      "description": "Kolorowa książeczka dla najmłodszych z zabawą w chowanego. Okienka zachęcają do wspólnego odkrywania bohaterów, rozmowy i czytania razem.",
-      "variant": "Ilustracje Ingeli P. Arrhenius"
     },
     {
       "id": 6,
@@ -112,17 +90,6 @@
       "shortDescription": "Kamper do ciągnięcia, Wandzia uwielbia autka i zwierzątka :)",
       "description": "Zabawka niemowlęca w kształcie kampera, z motywem leśnych przyjaciół. Zachęca do chwytania, odkrywania i poruszania się za zabawką.",
       "variant": "Zabawka niemowlęca"
-    },
-    {
-      "id": 12,
-      "name": "Drewniana pralka z żelazkiem, koszem i płynem do prania",
-      "image": "https://static2.redcart.pl/templates/images/thumb/24452/2560/2560/pl/0/templates/images/products/24452/1149ec004cc1ca763fdd0c054ee8f60b.png",
-      "url": "https://mamabrum.eu/p/197/993/drewniana-pralka-z-zelazkiem-koszem-i-plynem-do-prania-black-weeks-rabaty-do-50-.html",
-      "price": 125,
-      "category": "Zabawki i gry",
-      "shortDescription": "Drewniana zabawkowa pralka z akcesoriami do zabawy w dom. Wandzia mi pomaga przy normalnej pralce :D",
-      "description": "Zestaw do zabawy w dom z drewnianą pralką, żelazkiem, koszem i zabawkowym płynem do prania. Pozwala odgrywać codzienne scenki i rozwijać wyobraźnię.",
-      "variant": "Zestaw z akcesoriami"
     },
     {
       "id": 13,
